@@ -1,0 +1,5 @@
+FROM eclipse-temurin:8-jre-jammy
+WORKDIR /app
+COPY target/poi-system.jar /app/poi-system.jar
+EXPOSE 8080
+ENTRYPOINT ["java", "-XX:+UseContainerSupport", "-jar", "/app/poi-system.jar"]

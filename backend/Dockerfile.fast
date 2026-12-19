@@ -1,0 +1,2 @@
+FROM poi-system-backend:local
+COPY target/poi-system.jar /app/poi-system.jar

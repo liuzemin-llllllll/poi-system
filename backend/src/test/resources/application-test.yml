@@ -1,0 +1,21 @@
+spring:
+  datasource:
+    driver-class-name: org.h2.Driver
+    url: jdbc:h2:mem:poi_test;MODE=MySQL;DATABASE_TO_LOWER=TRUE;DB_CLOSE_DELAY=-1
+    username: sa
+    password:
+  sql:
+    init:
+      mode: always
+      schema-locations: classpath:schema.sql
+      data-locations: classpath:sample-data.sql
+
+app:
+  amap:
+    server-key:
+  crawl:
+    execute-after-feedback: false
+    scheduled-enabled: false
+  security:
+    admin-token: test-admin-token
+
